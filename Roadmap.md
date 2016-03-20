@@ -20,5 +20,7 @@
 
 * Add a captcha on the feedback_emails page to guarantee no spam bots
 
+* "News" module (with RTF?) for posting updates about the site
+
 
 
